@@ -1,3 +1,8 @@
+---
+layout: default
+title: Audiobook Stitcher
+---
+
 # Audiobook Stitcher
 
 ![Audiobook Stitcher Screenshot](app_image.png)
