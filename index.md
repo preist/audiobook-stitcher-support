@@ -1,16 +1,12 @@
 # Audiobook Stitcher
 
-![Audiobook Stitcher](app_image.png)
+![Audiobook Stitcher Screenshot](app_image.png)
 
 Welcome to Audiobook Stitcher! This app helps you create audiobooks from your audio files.
 
-## About
-
 Audiobook Stitcher combines multiple audio files into a single M4B audiobook with chapters, metadata, and cover art. All processing happens locally on your computer - your files and metadata never leave your device.
 
-## Getting Started
-
-Audiobook Stitcher makes it easy to turn your collection of audio files into a professional audiobook.
+---
 
 ## Adding Audio Files
 
