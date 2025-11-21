@@ -1,0 +1,12 @@
+title: Audiobook Stitcher
+description: Create professional audiobooks from your audio files
+theme: minima
+author: Igor Putina
+email: igorputina@hey.com
+
+# GitHub Pages settings
+baseurl: ""
+url: "https://preist.github.io"
+
+# Build settings
+markdown: kramdown
