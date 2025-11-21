@@ -39,7 +39,7 @@ Add a cover image to your audiobook:
 - **Drag and Drop:** Drag an image file onto the cover placeholder
 - **Double Click:** Double-click the cover area to open an image picker
 
-**Supported image formats:** PNG, JPEG, and HEIC.
+**Supported image formats:** PNG and JPEG.
 
 ### Track Names
 
@@ -95,7 +95,7 @@ Make sure you have added at least one audio file to your project. The button wil
 
 ### My cover image isn't appearing
 
-Ensure your image file is in a supported format (PNG, JPEG, or HEIC). Try using a different image file or converting it to PNG format.
+Ensure your image file is in a supported format (PNG or JPEG). Try using a different image file or converting it to PNG format.
 
 ### Export is taking a long time
 
