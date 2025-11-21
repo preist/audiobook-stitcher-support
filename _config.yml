@@ -4,7 +4,7 @@ author: Igor Putina
 email: igorputina@hey.com
 
 # GitHub Pages settings
-baseurl: ""
+baseurl: "/audiobook-stitcher-support"
 url: "https://preist.github.io"
 
 # Build settings

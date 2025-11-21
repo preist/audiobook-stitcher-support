@@ -5,7 +5,7 @@ title: Audiobook Stitcher
 
 # Audiobook Stitcher
 
-![Audiobook Stitcher Screenshot](app_image.png)
+![Audiobook Stitcher Screenshot]({{ site.baseurl }}/app_image.png)
 
 Welcome to Audiobook Stitcher! This app helps you create audiobooks from your audio files.
 
